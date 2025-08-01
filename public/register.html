@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - Budget Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Create Your Account</h1>
+    <form id="register-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="e.g. John Doe" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="e.g. john@example.com" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter a password" required />
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p class="form-footer">
+      Already have an account? <a href="login.html">Login here</a><br/>
+      <a href="homepage.html">Back to Home</a>
+    </p>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>

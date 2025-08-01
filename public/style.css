@@ -1,0 +1,264 @@
+/* Landing page styles */
+  body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .welcome-container {
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .welcome-container h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: #0077cc;
+  }
+  
+  .welcome-container p {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .button-group .btn {
+    padding: 12px 20px;
+    background-color: #0077cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+  }
+  
+  .button-group .btn:hover {
+    background-color: #005fa3;
+  }
+  
+/* Loading Screen */
+  #loading-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  #loading-screen h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  #loading-screen p {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+  }
+  
+  .loading-text {
+    font-style: italic;
+    animation: blink 1s infinite;
+  }
+  
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  
+  /* Welcome Screen (already included before) */
+  .hidden {
+    display: none;
+  }
+
+/* Register/Login Form Styles */
+  .form-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-container h1 {
+    text-align: center;
+    color: #0077cc;
+    margin-bottom: 25px;
+  }
+  
+  .form-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
+  .form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+  }
+  
+  .form-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .form-container button:hover {
+    background-color: #005fa3;
+  }
+  
+  .form-footer {
+    text-align: center;
+    margin-top: 20px;
+
+  }
+  
+/* ===== DASHBOARD STYLES ===== */
+
+.app-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.budget-input,
+.expense-input {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.summary {
+  background-color: #f0f8ff;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.summary p {
+  font-size: 1.1em;
+  margin: 8px 0;
+}
+
+.expense-list {
+  margin-top: 20px;
+}
+
+.expense-list h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #0077cc;
+}
+
+.expense-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.expense-list li {
+  background-color: #f9f9f9;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-left: 5px solid #0077cc;
+  border-radius: 4px;
+}
+
+.delete-btn {
+  float: right;
+  background-color: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  margin-left: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+/* Reset Button Styles */
+.reset-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset-btn {
+  background-color: #ffcc00;
+  color: #333;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reset-btn:hover {
+  background-color: #ffaa00;
+}
